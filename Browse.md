@@ -10,3 +10,10 @@ Only the specimen is displayed as a flow text.
 
 
 # Filters
+## Range Filters
+* Weight Axis: 
+* Other variable axes:
+
+## Selection Filter
+* Italics
+* Classifications
